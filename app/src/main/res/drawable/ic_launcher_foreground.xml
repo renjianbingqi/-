@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Active Biometric Heartbeat & Athletic "W" Logo -->
+    <!-- Colored Athlete Bands representing Strain (Blue), Recovery (Green), and Sleep (Purple) -->
+    
+    <!-- LEFT PILLAR: Blue (Strain) -->
+    <path
+        android:pathData="M24,36 L38,72 L46,72"
+        android:strokeWidth="5"
+        android:strokeColor="#00D1FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- MIDDLE PILLAR: Green (Recovery) -->
+    <path
+        android:pathData="M46,72 L54,34 L62,72"
+        android:strokeWidth="6"
+        android:strokeColor="#00FF66"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- RIGHT PILLAR: Purple (Sleep) -->
+    <path
+        android:pathData="M62,72 L70,72 L84,36"
+        android:strokeWidth="5"
+        android:strokeColor="#9E64FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Central Bio-Pulse Accent -->
+    <path
+        android:pathData="M38,54 L46,46 L54,62 L62,46 L70,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

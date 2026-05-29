@@ -1,0 +1,6 @@
+{
+  "name": "琥珀体能",
+  "description": "精简、现代的中国版WHOOP体能与恢复力追踪系统，帮助您平衡日常心血管负荷（Strain）、精力恢复度（Recovery）和睡眠质量（Sleep）。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
